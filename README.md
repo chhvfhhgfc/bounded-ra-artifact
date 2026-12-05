@@ -1,8 +1,8 @@
-# Demystifying and Eliminating Read Amplification in Multi-Order Drop-Behind Page Cache Scans
+# Decoupling Stream-Scoped Prefetching from Request-Scoped Drop-Behind Eviction in Multi-Order Page Caches
 
 This repository contains the Linux 7.0 kernel patches, user-space invariant verifiers, benchmark harnesses, randomized trial schedules, raw run-level datasets, and figure generation scripts accompanying the manuscript:
 
-> **Demystifying and Eliminating Read Amplification in Multi-Order Drop-Behind Page Cache Scans**  
+> **Decoupling Stream-Scoped Prefetching from Request-Scoped Drop-Behind Eviction in Multi-Order Page Caches**  
 > Hanghang Chen, Xiaobo Hai (North China University of Technology, Beijing 100144, China)
 
 ## Download the Complete Artifact
